@@ -49,30 +49,6 @@ All commands and their output are in `analysis_commands.txt`. Screenshots are in
 ## Summary
 The email is a phishing attempt. It combines an urgent and threatening subject, a generic greeting and sender, a vague claim of unusual activity, a deadline of "today", and a request to click an unencrypted link to verify identity. The sender domain also differs from the link domain. Together these are classic social engineering signs. The right action is not to click, report it, and delete it.
 
-## Interview Questions
-**1. What is phishing?**
-A social engineering attack where an attacker pretends to be a trusted source, usually by email, to trick the victim into giving away credentials or personal data, or into installing malware.
-
-**2. How to identify a phishing email?**
-Check the sender address and domain, look for urgency or threats, generic greetings, mismatched or shortened links, unexpected attachments, requests for passwords or payment, and spelling errors.
-
-**3. What is email spoofing?**
-Forging the `From` address so the email appears to come from someone else. It works because the basic email protocol does not verify the sender by itself.
-
-**4. Why are phishing emails dangerous?**
-They lead to stolen credentials, financial loss, malware or ransomware infection, and a way into a whole organisation.
-
-**5. How can you verify the sender's authenticity?**
-Check the full headers for SPF, DKIM and DMARC results, compare `From` with `Return-Path` and `Reply-To`, and contact the organisation through its official website or phone number, not through the email.
-
-**6. What tools can analyze email headers?**
-Google Admin Toolbox Messageheader, MXToolbox Email Header Analyzer, and the message source view in an email client.
-
-**7. What actions should be taken on suspected phishing emails?**
-Do not click links or open attachments. Do not reply. Report it to the IT or security team or use the report-phishing button. Then delete it. If you already clicked or entered a password, change the password and report it immediately.
-
-**8. How do attackers use social engineering in phishing?**
-They exploit fear, urgency, authority and trust: for example, a fake account suspension, a fake boss, or a fake prize. The aim is to make the victim act before thinking.
 
 ## Files
 - `README.md`: this report
