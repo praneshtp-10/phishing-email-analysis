@@ -1,0 +1,22 @@
+# Commands run on Kali Linux in ~/Task2_Phishing
+
+grep -i "^From:" phishing_sample.eml
+  -> From: Security Alert <security@example.net>
+
+grep -i "^To:" phishing_sample.eml
+  -> To: student@example.com
+
+grep -i "^Subject:" phishing_sample.eml
+  -> Subject: URGENT - Your Account Will Be Suspended
+
+grep -iE "urgent|suspended|verify|failure|unusual" phishing_sample.eml
+  -> matched the subject and 5 body lines (urgency / threat words)
+
+grep -Eo 'https?://[^ ]+' phishing_sample.eml
+  -> http://example.com/verify
+
+grep -iE "urgent|suspended|verify|failure|unusual|account" phishing_sample.eml
+  -> same as above, plus every use of "account"
+
+sha256sum phishing_sample.eml
+  -> ff21115754ce35348d1c601e64e991d7914aef993eb48866ed3c5f50ade03e5f  phishing_sample.eml
